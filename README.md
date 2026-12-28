@@ -1,4 +1,4 @@
-# MiuiCamera (AOSP-ready prebuilt module for Redmi 14C 5G / warm)
+# MiuiCamera (AOSP-ready prebuilt module for Redmi A4 5G / POCO C75 5G / warm)
 
 Source dump: `OS3.0.303.0.WGVINXM` (`Shyam07/android_dump_Xiaomi_mivendor`)
 
